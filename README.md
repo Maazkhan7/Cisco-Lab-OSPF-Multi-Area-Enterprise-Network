@@ -14,6 +14,8 @@ The ISP sits entirely in Area 0. BRANCH-A1 and BRANCH-A2 routers connect Areas 1
 
 ## 🗺️ Network Topology — 3-Area OSPF Design
 
+![Network topology](screenshots/topology-3area.png)
+
 ```
                          ┌──────────────────────────────────────┐
                          │         ISP (Router0)                │
@@ -389,17 +391,42 @@ show arp                           ! Layer 2 resolved neighbors
 ├── 📄 README.md
 ├── 📁 screenshots/
 │   ├── topology-3area.png
-│   ├── isp-show-ip-route-oia.png
-│   ├── isp-ospf-neighbor-full.png
-│   ├── isp-show-ip-ospf.png
-│   ├── isp-ospf-border-routers.png
-│   ├── isp-ospf-database.png
 │   ├── branch1a-show-ip-ospf.png
-│   ├── branch1a-show-arp.png
+│   ├── cross-area-ping.png
 │   ├── dhcp-server-8vlans.png
-│   └── cross-area-ping.png
+│   ├── isp-ospf-database.png
+│   ├── isp-ospf-neighbor-full.png
+│   └── isp-show-ip-route-oia.png
 └── 📄 Project121.pkt
 ```
+
+---
+
+## 📸 Screenshots
+
+**Branch1a show IP OSPF**
+
+![Branch1a show IP OSPF](screenshots/branch1a-show-ip-ospf.png)
+
+**Cross area ping**
+
+![Cross area ping](screenshots/cross-area-ping.png)
+
+**DHCP server 8vlans**
+
+![DHCP server 8vlans](screenshots/dhcp-server-8vlans.png)
+
+**ISP OSPF database**
+
+![ISP OSPF database](screenshots/isp-ospf-database.png)
+
+**ISP OSPF neighbor full**
+
+![ISP OSPF neighbor full](screenshots/isp-ospf-neighbor-full.png)
+
+**ISP show IP route oia**
+
+![ISP show IP route oia](screenshots/isp-show-ip-route-oia.png)
 
 ---
 
